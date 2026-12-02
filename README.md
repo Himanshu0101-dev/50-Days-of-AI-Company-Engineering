@@ -1,4 +1,4 @@
-50 Days of AI & Company Engineering Challenges
+# 50 Days of AI & Company Engineering Challenges
 A collection of 50 company-inspired coding challenges based on AI systems, backend engineering, distributed systems, production incidents, and real-world software engineering scenarios.
 
 Inspired by engineering problems seen at:
